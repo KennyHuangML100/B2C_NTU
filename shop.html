@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>購物頁 | Mercury 3C Select</title>
+  <meta name="description" content="篩選來自 PChome 與 Yahoo 購物的筆電、手機商品，並加入購物車。">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brandmark" href="index.html">
+        <span>M</span>
+        <div>
+          <strong>Mercury 3C Select</strong>
+          <small>Premium Online Store</small>
+        </div>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">首頁</a>
+        <a href="shop.html">購物頁</a>
+        <a href="product.html">商品介紹</a>
+      </nav>
+      <button class="cart-trigger" type="button" data-cart-open>
+        購物車
+        <span data-cart-count>0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">Collection</p>
+        <h1>購物頁</h1>
+        <p class="lead">
+          這裡把 PChome 與 Yahoo 購物的筆電、手機商品整合成同一個選品牆，
+          你可以直接依平台、品類與價格排序切換。
+        </p>
+      </section>
+
+      <section class="shop-layout" id="collection">
+        <div class="shop-main">
+          <article class="filter-panel">
+            <div class="filter-group">
+              <span>商品類別</span>
+              <div class="filter-pills">
+                <button class="pill is-active" type="button" data-filter-category="all">全部</button>
+                <button class="pill" type="button" data-filter-category="laptop">筆電</button>
+                <button class="pill" type="button" data-filter-category="phone">手機</button>
+              </div>
+            </div>
+            <div class="filter-group">
+              <span>平台來源</span>
+              <div class="filter-pills">
+                <button class="pill is-active" type="button" data-filter-source="all">全部</button>
+                <button class="pill" type="button" data-filter-source="pchome">PChome</button>
+                <button class="pill" type="button" data-filter-source="yahoo">Yahoo</button>
+              </div>
+            </div>
+            <div class="filter-tools">
+              <input class="search-input" type="search" placeholder="搜尋品牌、型號、平台" data-shop-search>
+              <select class="sort-select" data-shop-sort>
+                <option value="featured">精選排序</option>
+                <option value="price-asc">價格低到高</option>
+                <option value="price-desc">價格高到低</option>
+              </select>
+            </div>
+            <p class="filter-note">目前顯示 <strong data-result-count>0</strong> 項商品</p>
+          </article>
+
+          <div class="product-grid" data-product-grid></div>
+        </div>
+
+        <aside class="cart-panel" id="cart-panel">
+          <div class="cart-panel__head">
+            <p class="eyebrow">Cart</p>
+            <h2>購物清單</h2>
+          </div>
+          <div class="mini-cart" data-mini-cart></div>
+          <div class="cart-panel__footer">
+            <div>
+              <span>小計</span>
+              <strong data-cart-subtotal>NT$0</strong>
+            </div>
+            <button class="btn btn--solid btn--block" type="button">前往結帳流程</button>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Mercury 3C Select</p>
+      <span>以品牌形象站設計語言重構的 3C 線上購物頁</span>
+    </footer>
+  </div>
+
+  <script src="assets/data/products.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

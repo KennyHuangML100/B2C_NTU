@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>商品介紹 | Mercury 3C Select</title>
+  <meta name="description" content="查看 3C 商品介紹、重點規格與原始賣場連結。">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brandmark" href="index.html">
+        <span>M</span>
+        <div>
+          <strong>Mercury 3C Select</strong>
+          <small>Premium Online Store</small>
+        </div>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">首頁</a>
+        <a href="shop.html">購物頁</a>
+        <a href="product.html">商品介紹</a>
+      </nav>
+      <button class="cart-trigger" type="button" data-cart-open>
+        購物車
+        <span data-cart-count>0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="page-hero page-hero--tight">
+        <p class="eyebrow">Product Detail</p>
+        <h1>商品介紹頁</h1>
+        <p class="lead">
+          這一頁保留品牌官網式的資訊層次，把視覺、重點規格與購物動作集中在同一個頁面中。
+        </p>
+      </section>
+
+      <div data-product-shell></div>
+    </main>
+
+    <footer class="site-footer">
+      <p>Mercury 3C Select</p>
+      <span>資料整理日期：2026-03-24</span>
+    </footer>
+  </div>
+
+  <script src="assets/data/products.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

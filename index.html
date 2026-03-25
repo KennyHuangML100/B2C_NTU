@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mercury 3C Select</title>
+  <meta name="description" content="以品牌形象官網語言打造的 3C 線上購物網站，整合 PChome 與 Yahoo 購物的筆電、手機商品。">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brandmark" href="index.html">
+        <span>M</span>
+        <div>
+          <strong>Mercury 3C Select</strong>
+          <small>Premium Online Store</small>
+        </div>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">首頁</a>
+        <a href="shop.html">購物頁</a>
+        <a href="shop.html#collection">商品總覽</a>
+        <a href="product.html">產品介紹</a>
+      </nav>
+      <button class="cart-trigger" type="button" data-cart-open>
+        購物車
+        <span data-cart-count>0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__content reveal-up">
+          <p class="eyebrow">Inspired By Elegant Corporate Landing Pages</p>
+          <h1>把品牌官網的質感，做成可以直接下單的 3C 購物體驗。</h1>
+          <p class="lead">
+            以參考站常見的大圖 Banner、金色重點、細緻分區與品牌語言為骨架，
+            重新設計成面向筆電與手機的線上購物網站，並整合 PChome 與 Yahoo 購物的商品資料。
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--solid" href="shop.html">前往購物頁</a>
+            <a class="btn btn--ghost" href="product.html">看商品介紹頁</a>
+          </div>
+          <div class="hero__stats">
+            <div><strong>40</strong><span>商品總數</span></div>
+            <div><strong>2</strong><span>來源平台</span></div>
+            <div><strong>2</strong><span>3C 類別</span></div>
+          </div>
+        </div>
+        <div class="hero__visual reveal-up delay-1">
+          <div class="visual-card visual-card--primary">
+            <p>人氣熱銷</p>
+            <strong>筆電 / 手機</strong>
+            <span>以大片留白、金屬感邊框與暖金色塊重塑購物首頁。</span>
+          </div>
+          <div class="visual-card visual-card--secondary">
+            <p>Marketplace Blend</p>
+            <strong>PChome + Yahoo</strong>
+            <span>商品卡同步保留來源平台與原始賣場連結。</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <p class="eyebrow">Popular</p>
+          <h2>人氣熱銷</h2>
+        </div>
+        <div class="product-grid" data-featured-grid></div>
+      </section>
+
+      <section class="section section--soft">
+        <div class="split-layout">
+          <article class="story-card reveal-up">
+            <p class="eyebrow">Brand Story</p>
+            <h2>品牌形象頁的閱讀節奏，轉化成購物站的信任感。</h2>
+            <p>
+              版型採用大視覺首屏、卡片式分類與細節導向的留白設計，
+              讓使用者不是一進站就被價格轟炸，而是先建立「選品有審美、有整理」的品牌印象。
+            </p>
+          </article>
+          <article class="benefit-card reveal-up delay-1">
+            <p class="eyebrow">Shopping Flow</p>
+            <ul class="process-list">
+              <li>首頁先建立品牌感與精選印象</li>
+              <li>購物頁可依平台與類別篩選</li>
+              <li>產品介紹頁提供規格、說明與導購</li>
+              <li>購物車用 localStorage 模擬完整體驗</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <p class="eyebrow">Curated Mix</p>
+          <h2>平台精選</h2>
+        </div>
+        <div class="product-grid compact-grid" data-curated-strip></div>
+      </section>
+
+      <section class="section section--accent">
+        <div class="cta-panel">
+          <div>
+            <p class="eyebrow">Ready To Shop</p>
+            <h2>直接進購物頁比價、篩選、加入購物車。</h2>
+            <p>目前版本已整理筆電與手機各類商品，並保留每一項商品對應的原始賣場來源。</p>
+          </div>
+          <div class="cta-panel__actions">
+            <a class="btn btn--solid" href="shop.html">進入購物頁</a>
+            <a class="btn btn--ghost" href="shop.html#cart-panel">查看購物車</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Mercury 3C Select</p>
+      <span>資料來源：PChome 24h、Yahoo 購物</span>
+    </footer>
+  </div>
+
+  <script src="assets/data/products.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
